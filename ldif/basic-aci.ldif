@@ -1,0 +1,9 @@
+dn: ou=people,dc=example,dc=com
+changetype: modify
+add: aci
+aci: (target="ldap:///ou=people,dc=example,dc=com")
+    (targetattr="*")
+    (version 3.0;
+    acl "Allow basic read access to user jdoe";
+    allow (read, search, compare)
+    userdn="ldap:///uid=jdoe,ou=people,dc=example,dc=com";)

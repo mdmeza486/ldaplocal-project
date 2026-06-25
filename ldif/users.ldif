@@ -1,0 +1,17 @@
+dn: uid=jdoe,ou=people,dc=example,dc=com
+objectClass: inetOrgPerson
+cn: John Doe
+sn: Doe
+givenName: John
+uid: jdoe
+mail: jdoe@example.com
+userPassword: password123
+
+dn: uid=asmith,ou=people,dc=example,dc=com
+objectClass: inetOrgPerson
+cn: Alice Smith
+sn: Smith
+givenName: Alice
+uid: asmith
+mail: asmith@example.com
+userPassword: password456

@@ -1,0 +1,8 @@
+dn: ou=people,dc=example,dc=org
+changetype: modify
+add: aci
+aci: (targetattr="cn || sn || givenName || uid")
+ (version 3.0;
+  acl "Allow jdoe to read limited attributes";
+  allow (read,search,compare)
+  userdn="ldap:///uid=jdoe,ou=people,dc=example,dc=org";)
